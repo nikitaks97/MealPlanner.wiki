@@ -75,6 +75,8 @@ Check the running containers. command: docker compose ps
 
 ![image](https://github.com/user-attachments/assets/551b0821-dc42-4640-82bf-823256269cdd)
 
+Accessing from the browser at https://localhost:5000/
+
 ![image](https://github.com/user-attachments/assets/56db71fd-70ff-4c77-b49b-95b1bad5a982)
 
 
